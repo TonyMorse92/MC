@@ -1,0 +1,10 @@
+# For EDA 
+notebook
+
+# For Analysis
+numpy
+matplotlib
+pandas
+pandas_datareader
+scipy
+statsmodels
